@@ -184,6 +184,14 @@ Icon and logo assets by [Amber McMahon](https://thefoxesden.carrd.co/).
 
 ---
 
+## AI use
+
+I use AI in my development process. I don't tag it in commit messages, issues, or pull requests, because I review everything I release and I'm responsible for it either way.
+
+I have professional experience in the area this project covers. Mostly I use AI to take a personal project that only had to work for me and turn it into something other people can use.
+
+---
+
 ## Licence
 
 See [LICENSE](LICENSE).

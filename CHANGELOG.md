@@ -7,6 +7,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [1.1.13] - 2026-12-01
+
+### Changed
+
+- No runtime dependency changes in this release: the integration declares no `requirements`
+  and still has no third-party runtime dependencies.
+- Refreshed development dependencies and `uv.lock`: `ruff` 0.17.5 → 0.17.6 and `ty` 0.0.104 →
+  0.0.112. These are tooling dependencies only and are not installed with the integration.
+- Bumped GitHub Action pins: `astral-sh/setup-uv` v10.3.3 → v10.4.0 and the
+  `home-assistant/actions/hassfest` master HEAD.
+
+### Documentation
+
+- Added an "AI use" section to the README.
+
+---
+
 ## [1.1.12] - 2026-11-19
 
 ### Changed
